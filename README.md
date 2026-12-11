@@ -9,11 +9,11 @@ https://colab.research.google.com/drive/1AqnkP69Qtw_OljLYSJkNjZ01yL2Mxb2e?usp=sh
 
 ## Sobre o projeto
 
-Este projeto apresenta uma análise espacial de parques e unidades de conservação do município de São Paulo, utilizando dados geográficos e ferramentas de geoprocessamento.
+Este projeto apresenta uma análise espacial de parques e unidades de conservação do município de São Paulo, utilizando dados geográficos para análises em ambiente de programação com linguagem Python.
 
 ## Repositório
 
-- dados: arquivos geográficos utilizados na análise
+- dados: arquivos utilizados na análise
 - notebook com os processos e resultados
 
 ## Ferramentas utilizadas
